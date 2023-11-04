@@ -2,7 +2,7 @@
 
 ## Module 14 - Função
 
-* [**Explicando Função**](https://github.com/htmribeiro/api-agenda-evento/wiki/explicacao-funcao#14-01-explicacao-funcao)
+* [**Explicando Função**](https://github.com/htmribeiro/api-agenda-evento/wiki/Explica%C3%A7%C3%A3o-Fun%C3%A7%C3%A3o#1401---explica%C3%A7%C3%A3o-fun%C3%A7%C3%A3o)
 
 ## Module 18 - Setup Campeão
 

@@ -150,11 +150,11 @@ escopo ***interno*** de uma função, precisamos do return da função.
 
 São [documents][2] que tratam de novas funcionalidade e procedimentos para a linguagem python.
 
-A [PEP-8][1] foi publicada em 2001 e escrita pelo Guido van Rossum e mais dois colegas
+A [PEP-8][1] foi publicada em 2001 e escrita pelo *Guido van Rossum* e mais dois colegas
 
 ---
 
-**| [< PREV]() | [HOME](https://github.com/htmribeiro/api-agenda-evento/wiki/) | [UP](https://github.com/htmribeiro/api-agenda-evento/wiki/explicacao-funcao#14-01-explicacao-funcao) | [NEXT >]() |**
+**| [< PREV]() | [HOME](https://github.com/htmribeiro/api-agenda-evento/wiki/) | [UP](https://github.com/htmribeiro/api-agenda-evento/wiki/Explica%C3%A7%C3%A3o-Fun%C3%A7%C3%A3o#1401---explica%C3%A7%C3%A3o-fun%C3%A7%C3%A3o) | [NEXT >]() |**
 
 [](links)
 
