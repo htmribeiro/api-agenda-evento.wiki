@@ -1,5 +1,9 @@
 # Course Content
 
+## Module 14 - Função
+
+* [**Explicando Função**](https://github.com/htmribeiro/api-agenda-evento/wiki/explicacao-funcao#14-01-explicacao-funcao)
+
 ## Module 18 - Setup Campeão
 
 * [**Aula 1 - Virada de Chave**](https://github.com/htmribeiro/api-agenda-evento/wiki/virada-de-chave#01-virada-de-chave)
