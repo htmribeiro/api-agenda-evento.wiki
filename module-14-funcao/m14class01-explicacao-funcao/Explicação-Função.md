@@ -2,7 +2,7 @@
 
 ## Descrição
 
-Função está vinculada a palavra rotina e rotina é algo que vc faz constantemente.
+Função está vinculada a palavra rotina e rotina é algo que você faz constantemente.
 
 ### Algumas funções built-in do Python
 
