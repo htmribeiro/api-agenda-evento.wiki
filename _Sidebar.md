@@ -7,4 +7,4 @@
 * [**Aula 3 - Instalar e configurar GIT**]()
 
 ---
-**| [HOME](https://github.com/htmribeiro/api-agenda-evento/wiki/m18class01-virada-de-chave#module-18-setup-campeao) | [TOP](https://github.com/htmribeiro/api-agenda-evento/wiki/_sidebar#course-content) |**
+**| [HOME](https://github.com/htmribeiro/api-agenda-evento/wiki/home) | [TOP](https://github.com/htmribeiro/api-agenda-evento/wiki/_sidebar#course-content) |**
