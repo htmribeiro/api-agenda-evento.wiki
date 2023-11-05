@@ -154,7 +154,7 @@ A [PEP-8][1] foi publicada em 2001 e escrita pelo *Guido van Rossum* e mais dois
 
 ---
 
-**| [< PREV]() | [HOME](https://github.com/htmribeiro/api-agenda-evento/wiki/) | [UP](https://github.com/htmribeiro/api-agenda-evento/wiki/Explica%C3%A7%C3%A3o-Fun%C3%A7%C3%A3o#1401---explica%C3%A7%C3%A3o-fun%C3%A7%C3%A3o) | [NEXT >]() |**
+**| [< PREV]() | [HOME](https://github.com/htmribeiro/api-agenda-evento/wiki/) | [UP](https://github.com/htmribeiro/api-agenda-evento/wiki/Explica%C3%A7%C3%A3o-Fun%C3%A7%C3%A3o#1401---explica%C3%A7%C3%A3o-fun%C3%A7%C3%A3o) | [NEXT >](https://github.com/htmribeiro/api-agenda-evento/wiki/Prepare-se-para-a-guerra#1402---prepare-se-para-a-guerra) |**
 
 [](links)
 
