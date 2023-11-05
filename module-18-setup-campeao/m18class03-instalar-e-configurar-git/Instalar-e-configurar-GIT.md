@@ -1,4 +1,4 @@
-# 03. Instalar e configurar GIT
+# 18.03 - Instalar e configurar GIT
 
 ## Atividades da Aula
 
@@ -18,11 +18,12 @@
 
 * [Link da Aula][1]
 
+---
+
+**| [< PREV](https://github.com/htmribeiro/api-agenda-evento/wiki/criar-repositorio-no-github#1802---criar-repositorio-no-github) | [HOME](https://github.com/htmribeiro/api-agenda-evento/wiki/) | [UP](https://github.com/htmribeiro/api-agenda-evento/wiki/instalar-e-configurar-git#1803---instalar-e-configurar-git) | [NEXT >]() |**
+
 [](Links)
 
 [1]: https://dashboard.kiwify.com.br/course/354a4156-125f-4977-9af7-de014669a50c?lesson=bde7da9f-37c0-43d1-a14d-762232039bd2
 [2]: https://git-scm.com/download/win
 [3]: https://docs.github.com/pt/authentication/connecting-to-github-with-ssh/about-ssh
----
-
-**| [< PREV](https://github.com/htmribeiro/api-agenda-evento/wiki/criar-repositorio-no-github#02-criar-repositorio-no-github) | [HOME](https://github.com/htmribeiro/api-agenda-evento/wiki/) | [UP](https://github.com/htmribeiro/api-agenda-evento/wiki/instalar-e-configurar-git#03-instalar-e-configurar-git) | [NEXT >]() |**

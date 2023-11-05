@@ -80,8 +80,8 @@ saudar('Hamilton')
 saudar('Hamilton', 'Boa tarde')
 ```
 
-Até aqui vimos como passamos um valor "de fora" para dentro de uma função,  
-agora vamos ver um exemplo de como passar um valor "de dentro" para fora de  
+Até aqui vimos como passamos um valor *"de fora"* para dentro de uma função,  
+agora vamos ver um exemplo de como passar um valor *"de dentro"* para fora de  
 uma função, utilizando a palavra reservada **`return`**.
 
 #### Exemplo 5 - Função com `return`
@@ -103,8 +103,14 @@ media_do_aluno = calcular_media(9, 4)
 verificar_se_aluno_aprovado(media_do_aluno)
 ```
 
+#### Referencias
+
+* [Link da Aula][1]
+
 ---
 
 **| [< PREV](https://github.com/htmribeiro/api-agenda-evento/wiki/Explica%C3%A7%C3%A3o-Fun%C3%A7%C3%A3o#1401---explica%C3%A7%C3%A3o-fun%C3%A7%C3%A3o) | [HOME](https://github.com/htmribeiro/api-agenda-evento/wiki/) | [UP](https://github.com/htmribeiro/api-agenda-evento/wiki/Prepare-se-para-a-guerra#1402---prepare-se-para-a-guerra) | [NEXT >]() |**
 
 [](links)
+
+[1]: <https://dashboard.kiwify.com.br/course/354a4156-125f-4977-9af7-de014669a50c?lesson=1115db5b-fbd4-4d3e-8ac9-428513fe4225>

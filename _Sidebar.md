@@ -9,9 +9,9 @@
 
 ### Module 18 - Setup Campeão
 
-* [**Virada de Chave**](https://github.com/htmribeiro/api-agenda-evento/wiki/virada-de-chave#01-virada-de-chave)
-* [**Criar repositório no Github**](https://github.com/htmribeiro/api-agenda-evento/wiki/criar-repositorio-no-github#02-criar-repositorio-no-github)
-* [**Instalar e configurar GIT**](https://github.com/htmribeiro/api-agenda-evento/wiki/instalar-e-configurar-git#03-instalar-e-configurar-git)
+* [**Virada de Chave**](https://github.com/htmribeiro/api-agenda-evento/wiki/virada-de-chave#1801---virada-de-chave)
+* [**Criar repositório no Github**](https://github.com/htmribeiro/api-agenda-evento/wiki/criar-repositorio-no-github#1802---criar-repositorio-no-github)
+* [**Instalar e configurar GIT**](https://github.com/htmribeiro/api-agenda-evento/wiki/instalar-e-configurar-git#1803---instalar-e-configurar-git)
 
 ---
 **| [HOME](https://github.com/htmribeiro/api-agenda-evento/wiki/home) | [TOP](https://github.com/htmribeiro/api-agenda-evento/wiki/_sidebar#course-content) |**

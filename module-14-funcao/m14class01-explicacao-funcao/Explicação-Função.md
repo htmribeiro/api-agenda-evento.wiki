@@ -148,9 +148,13 @@ escopo ***interno*** de uma função, precisamos do return da função.
 
 ### O que é [PEP-8][1]
 
-São [documents][2] que tratam de novas funcionalidade e procedimentos para a linguagem python.
+São [documents][3] que tratam de novas funcionalidade e procedimentos para a linguagem python.
 
-A [PEP-8][1] foi publicada em 2001 e escrita pelo *Guido van Rossum* e mais dois colegas
+A [PEP-8][2] foi publicada em 2001 e escrita pelo *Guido van Rossum* e mais dois colegas
+
+#### Referencias
+
+* [Link da Aula][1]
 
 ---
 
@@ -158,5 +162,6 @@ A [PEP-8][1] foi publicada em 2001 e escrita pelo *Guido van Rossum* e mais dois
 
 [](links)
 
-[1]: https://peps.python.org/pep-0008/
-[2]: https://pep8.org/
+[1]: https://dashboard.kiwify.com.br/course/354a4156-125f-4977-9af7-de014669a50c?lesson=dcabd055-f09f-4ee6-b974-51511453977e
+[2]: <https://peps.python.org/pep-0008/>
+[3]: <https://pep8.org/>
