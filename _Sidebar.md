@@ -6,6 +6,7 @@
 
 * [**Explicação Função**](https://github.com/htmribeiro/api-agenda-evento/wiki/Explica%C3%A7%C3%A3o-Fun%C3%A7%C3%A3o#1401---explica%C3%A7%C3%A3o-fun%C3%A7%C3%A3o)
 * [**Prepare-se para a Guerra**](https://github.com/htmribeiro/api-agenda-evento/wiki/Prepare-se-para-a-guerra#1402---prepare-se-para-a-guerra)
+* [**Exercícios e Gabaritos**](https://github.com/htmribeiro/api-agenda-evento/wiki/Exercicios-e-Gabaritos#m%C3%B3dulo-14---exerc%C3%ADcios-e-gabaritos)
 
 ### Module 18 - Setup Campeão
 
