@@ -85,13 +85,33 @@ printar_texto_adaptavel('Hamilton Ribeiro')
 <!>
 <inicio>
 
+Crie uma função, que receba três parâmetros: início, fim e passo.  
+Seu programa tem que realizar três contagens através da função criada:
+- de 1 até 8, de 1 em 1
+- de 8 até 0, de 2 em 2
+- uma contagem "diferentona"
+
 </fim>
 ```
 
 ### [Gabarito 4][g4]
 
 ```py
+def contar(inicio, fim, passo):
+    print(f'\nContagem de {incio} até {fim} de {passo} em {passo}: ', end='')
 
+    if step < 0:
+        stop -= 1
+    else:
+        stop += 1
+
+    for indice in range(inicio, fim, passo):
+        print(indice, end=' ')
+
+
+contar(1, 8, 1)
+contar(8, 0, -2)
+contar(1, 20, 3)
 ```
 
 ## [Exercício 5][e5]
@@ -100,13 +120,43 @@ printar_texto_adaptavel('Hamilton Ribeiro')
 <!>
 <inicio>
 
+Crie uma função, que vai receber como parâmetro o ano de nascimento de uma  
+pessoa, retornando um valor literal indicando se uma pessoa tem voto NEGADO,  
+OPCIONAL e OBRIGATÓRIO nas eleições.
+
 </fim>
 ```
 
 ### [Gabarito 5][g5]
 
 ```py
+from datetime import date
 
+
+def verificar_idade_para_voto(ano_nascimento):
+    ano_atual = date.today().year
+    idade = ano_atual - ano_nascimento
+    print(f'Você tem {idade} anos.', end=' ')
+
+    if 18 <= idade <= 60:
+        return 'Voto OBRIGATÓRIO'
+        # Ou 
+        # voto =  'Voto OBRIGATÓRIO'
+    elif 16 <= idade < 18 or idade > 60:
+        return 'Voto OPCIONAL'
+        # Ou 
+        # voto = 'Voto OPCIONAL'
+    else:
+        return 'Voto NEGADO'
+        # Ou 
+        # voto = 'Voto NEGADO'
+
+    # return voto
+
+
+ano_nascimento = int(input('Em que ano você nasceu? '))
+voto = verificar_idade_para_voto(ano_nascimento)
+print(voto)
 ```
 
 ## [Exercício 6][e6]
@@ -181,10 +231,10 @@ printar_texto_adaptavel('Hamilton Ribeiro')
 [g2]: https://dashboard.kiwify.com.br/course/354a4156-125f-4977-9af7-de014669a50c?lesson=b6d94396-8bbe-4c4e-b44b-d57dc985b768
 [e3]: https://dashboard.kiwify.com.br/course/354a4156-125f-4977-9af7-de014669a50c?lesson=716078ca-3432-4695-af8f-f75e0842c892
 [g3]: https://dashboard.kiwify.com.br/course/354a4156-125f-4977-9af7-de014669a50c?lesson=090f324d-39a4-4d49-aacb-12dceb253b5d
-[e4]: 
-[g4]: 
-[e5]: 
-[g5]: 
+[e4]: https://dashboard.kiwify.com.br/course/354a4156-125f-4977-9af7-de014669a50c?lesson=6469e1d1-5924-4797-b983-e8466087f041
+[g4]: https://dashboard.kiwify.com.br/course/354a4156-125f-4977-9af7-de014669a50c?lesson=199632d0-ffa8-48f2-a1a6-e5dc9df9064f
+[e5]: https://dashboard.kiwify.com.br/course/354a4156-125f-4977-9af7-de014669a50c?lesson=e2aea47f-a9bc-4bbd-b5de-723e55f86547
+[g5]: https://dashboard.kiwify.com.br/course/354a4156-125f-4977-9af7-de014669a50c?lesson=2a96502c-6998-43b0-9c37-5fd8d2549c97
 [e6]: 
 [g6]: 
 [e7]: 
