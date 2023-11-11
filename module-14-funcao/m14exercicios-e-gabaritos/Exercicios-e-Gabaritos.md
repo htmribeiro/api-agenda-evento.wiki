@@ -165,13 +165,36 @@ print(voto)
 <!>
 <inicio>
 
+Crie uma função que receba dois parâmetros: o primeiro será o número a  
+calcular e o segundo um booleano, indicando se será mostrado ou não na tela o  
+processo de cálculo do fatorial.
+
 </fim>
 ```
 
 ### [Gabarito 6][g6]
 
 ```py
+def calcular_fatorial(numero, visualizar_calculo=False):
+    fatorial = 1
 
+    print(f'\nO fatorial de {numero}! é: ', end='')
+
+    for indice in range(numero, 0, -1):
+        fatorial *= indice
+
+        if visualizar_calculo is True:
+            caracter = 'x'
+
+            if indice == 1:
+                caracter = '='
+            print(f'{indice} {caracter}', end=' ')
+
+    print(f'{fatorial}\n')
+
+
+numero = int(input('Digite um número: '))
+calcular_fatorial(numero, visualizar_calculo=True)
 ```
 
 ## [Exercício 7][e7]
@@ -180,13 +203,47 @@ print(voto)
 <!>
 <inicio>
 
+Crie uma função que pode receber uma lista de notas de alunos e vai retornar  
+um dicionário com as seguintes informações:
+
+- Quantidade de notas
+- A maior nota
+- A menor nota
+- A média da turma
+- A situação (opcional)
+
 </fim>
 ```
 
 ### [Gabarito 7][g7]
 
 ```py
+def exibir_media_aluno(lista_notas, situacao=False):
+    quantidade_notas = len(lista_notas)
+    maior_nota = max(lista_notas)
+    menor_nota = min(lista_notas)
+    media = sum(lista_notas) / quantidade_notas
 
+    relatorio = {
+        'quantidade_notas': quantidade_notas,
+        'maior': maior_nota,
+        'menor': menor_nota,
+        'media': media
+    }
+
+    if situacao is True:
+        if media >= 7:
+            relatorio['situacao'] = 'APROVADO'
+        else:
+            relatorio['situacao'] = 'REPROVADO'
+
+    return relatorio
+
+
+# notas = [5, 10, 8, 6]
+notas = [5, 3, 5, 6]
+gerar_relatorio = exibir_media_aluno(notas, True)
+print(gerar_relatorio)
 ```
 
 ## [Exercício 8][e8]
@@ -235,10 +292,10 @@ print(voto)
 [g4]: https://dashboard.kiwify.com.br/course/354a4156-125f-4977-9af7-de014669a50c?lesson=199632d0-ffa8-48f2-a1a6-e5dc9df9064f
 [e5]: https://dashboard.kiwify.com.br/course/354a4156-125f-4977-9af7-de014669a50c?lesson=e2aea47f-a9bc-4bbd-b5de-723e55f86547
 [g5]: https://dashboard.kiwify.com.br/course/354a4156-125f-4977-9af7-de014669a50c?lesson=2a96502c-6998-43b0-9c37-5fd8d2549c97
-[e6]: 
-[g6]: 
-[e7]: 
-[g7]: 
+[e6]: https://dashboard.kiwify.com.br/course/354a4156-125f-4977-9af7-de014669a50c?lesson=72d00006-ee6e-4853-b264-614f65259b8c
+[g6]: https://dashboard.kiwify.com.br/course/354a4156-125f-4977-9af7-de014669a50c?lesson=7908404f-468b-4122-849c-62e37922ecb7
+[e7]: https://dashboard.kiwify.com.br/course/354a4156-125f-4977-9af7-de014669a50c?lesson=5bdf3348-9650-4890-97cf-f9dff041cde3
+[g7]: https://dashboard.kiwify.com.br/course/354a4156-125f-4977-9af7-de014669a50c?lesson=784ed7d3-5522-4337-b3d3-2d22449fc34c
 [e8]: 
 [g8]: 
 [e9]: 
