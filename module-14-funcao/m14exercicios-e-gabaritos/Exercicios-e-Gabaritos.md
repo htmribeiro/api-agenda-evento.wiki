@@ -252,13 +252,45 @@ print(gerar_relatorio)
 <!>
 <inicio>
 
+Crie 4 funções. Uma para aumentar, outra para diminuir, outra para retornar o  
+dobro e outra para a metade.
+
 </fim>
 ```
 
 ### [Gabarito 8][g8]
 
 ```py
+def aumentar(preco):
+    aumento = preco + preco / 100 * 10
+    return aumento
 
+
+def diminuir(preco):
+    desconto = preco - preco / 100 * 10
+    return desconto
+
+
+def dobrar(preco):
+    dobro_preco = preco * 2
+    return dobro_preco
+
+
+def metade(preco):
+    metade_preco = preco / 2
+    return metade_preco
+
+
+preco = float(input('Digite um preço: '))
+aumento = aumentar(preco)
+desconto = diminuir(preco)
+dobro_preco = dobrar(preco)
+metade_preco = metade(preco)
+
+print(f'A metade de {preco} é {metade_preco}')
+print(f'O dobro de {preco} é {dobro_preco}')
+print(f'O preço com 10% de aumento é: {aumento}')
+print(f'O preço com 10% de desconto é: {desconto}')
 ```
 
 ## [Exercício 9][e9]
@@ -267,13 +299,48 @@ print(gerar_relatorio)
 <!>
 <inicio>
 
+Modifique as funções que foram criadas no exercício anterior para que eles aceitem um parâmetro a mais, informando se o valor retornado por elas vai ser ou não formatado com o "R$".
+
 </fim>
 ```
 
 ### [Gabarito 9][g9]
 
 ```py
+def aumentar(preco, formatar=False):
+    aumento = preco + preco / 100 * 10
 
+    if formatar is True:
+        return f'R$ {aumento}'
+
+    return aumento
+
+
+def diminuir(preco, formatar=False):
+    desconto = preco - preco / 100 * 10
+    return desconto
+
+
+def dobrar(preco, formatar=False):
+    dobro_preco = preco * 2
+    return dobro_preco
+
+
+def metade(preco, formatar=False):
+    metade_preco = preco / 2
+    return metade_preco
+
+
+preco = float(input('Digite um preço: '))
+aumento = aumentar(preco, formatar=True)
+desconto = diminuir(preco, formatar=True)
+dobro_preco = dobrar(preco, formatar=True)
+metade_preco = metade(preco, formatar=True)
+
+print(f'A metade de {preco} é {metade_preco}')
+print(f'O dobro de {preco} é {dobro_preco}')
+print(f'O preço com 10% de aumento é: {aumento}')
+print(f'O preço com 10% de desconto é: {desconto}')
 ```
 
 ---
@@ -296,7 +363,7 @@ print(gerar_relatorio)
 [g6]: https://dashboard.kiwify.com.br/course/354a4156-125f-4977-9af7-de014669a50c?lesson=7908404f-468b-4122-849c-62e37922ecb7
 [e7]: https://dashboard.kiwify.com.br/course/354a4156-125f-4977-9af7-de014669a50c?lesson=5bdf3348-9650-4890-97cf-f9dff041cde3
 [g7]: https://dashboard.kiwify.com.br/course/354a4156-125f-4977-9af7-de014669a50c?lesson=784ed7d3-5522-4337-b3d3-2d22449fc34c
-[e8]: 
-[g8]: 
-[e9]: 
-[g9]: 
+[e8]: https://dashboard.kiwify.com.br/course/354a4156-125f-4977-9af7-de014669a50c?lesson=a9bb3ab1-59e3-4624-b133-82d43358a3e5
+[g8]: https://dashboard.kiwify.com.br/course/354a4156-125f-4977-9af7-de014669a50c?lesson=2822bef0-e435-4cbc-8f8b-83bc8cd266b0
+[e9]: https://dashboard.kiwify.com.br/course/354a4156-125f-4977-9af7-de014669a50c?lesson=84be6170-b298-4eac-a609-40a5cad43b33
+[g9]: https://dashboard.kiwify.com.br/course/354a4156-125f-4977-9af7-de014669a50c?lesson=03903070-eb88-4040-a51a-1353e65b0802
