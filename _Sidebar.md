@@ -8,6 +8,12 @@
 * [**Prepare-se para a Guerra**](https://github.com/htmribeiro/api-agenda-evento/wiki/Prepare-se-para-a-guerra#1402---prepare-se-para-a-guerra)
 * [**Exercícios e Gabaritos**](https://github.com/htmribeiro/api-agenda-evento/wiki/Exercicios-e-Gabaritos#m%C3%B3dulo-14---exerc%C3%ADcios-e-gabaritos)
 
+### Module 15 - Tudo em Python é objeto
+
+* [**Introdução a objeto**](https://github.com/htmribeiro/api-agenda-evento/wiki/)
+* [**Prepare-se para a Guerra**](https://github.com/htmribeiro/api-agenda-evento/wiki/)
+* [**Exercícios e Gabaritos**](https://github.com/htmribeiro/api-agenda-evento/wiki/)
+
 ### Module 18 - Setup Campeão
 
 * [**Virada de Chave**](https://github.com/htmribeiro/api-agenda-evento/wiki/virada-de-chave#1801---virada-de-chave)
