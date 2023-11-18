@@ -10,7 +10,7 @@
 
 ### Module 15 - Tudo em Python é objeto
 
-* [**Introdução a objeto**](https://github.com/htmribeiro/api-agenda-evento/wiki/)
+* [**Introdução a objeto**](https://github.com/htmribeiro/api-agenda-evento/wiki/Introdu%C3%A7%C3%A3o-a-objeto#1501---introdu%C3%A7%C3%A3o-a-objetos)
 * [**Prepare-se para a Guerra**](https://github.com/htmribeiro/api-agenda-evento/wiki/)
 * [**Exercícios e Gabaritos**](https://github.com/htmribeiro/api-agenda-evento/wiki/)
 
