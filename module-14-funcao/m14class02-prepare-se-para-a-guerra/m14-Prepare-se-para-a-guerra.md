@@ -109,7 +109,7 @@ verificar_se_aluno_aprovado(media_do_aluno)
 
 ---
 
-**| [< PREV](https://github.com/htmribeiro/api-agenda-evento/wiki/m14-Explica%C3%A7%C3%A3o-Fun%C3%A7%C3%A3o#1401---explica%C3%A7%C3%A3o-fun%C3%A7%C3%A3o) | [HOME](https://github.com/htmribeiro/api-agenda-evento/wiki/) | [UP](https://github.com/htmribeiro/api-agenda-evento/wiki/m14-Prepare-se-para-a-guerra#1402---prepare-se-para-a-guerra) | [NEXT >](https://github.com/htmribeiro/api-agenda-evento/wiki/m14-Exercicios-e-Gabaritos#m%C3%B3dulo-14---exerc%C3%ADcios-e-gabaritos) |**
+**| [< PREV](https://github.com/htmribeiro/api-agenda-evento/wiki/m14-Explica%C3%A7%C3%A3o-Fun%C3%A7%C3%A3o#1401---explica%C3%A7%C3%A3o-fun%C3%A7%C3%A3o) | [HOME](https://github.com/htmribeiro/api-agenda-evento/wiki/) | [UP](https://github.com/htmribeiro/api-agenda-evento/wiki/m14-Prepare-se-para-a-guerra#1402---prepare-se-para-a-guerra) | [NEXT >](https://github.com/htmribeiro/api-agenda-evento/wiki/m14-Exerc%C3%ADcios-e-Gabaritos#m%C3%B3dulo-14--exerc%C3%ADcios-e-gabaritos) |**
 
 [](links)
 
