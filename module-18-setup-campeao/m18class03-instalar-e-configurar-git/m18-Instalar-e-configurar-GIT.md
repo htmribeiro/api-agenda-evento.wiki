@@ -20,7 +20,7 @@
 
 ---
 
-**| [< PREV](https://github.com/htmribeiro/api-agenda-evento/wiki/criar-repositorio-no-github#1802---criar-repositorio-no-github) | [HOME](https://github.com/htmribeiro/api-agenda-evento/wiki/) | [UP](https://github.com/htmribeiro/api-agenda-evento/wiki/instalar-e-configurar-git#1803---instalar-e-configurar-git) | [NEXT >]() |**
+**| [< PREV](https://github.com/htmribeiro/api-agenda-evento/wiki/m18-criar-repositorio-no-github#1802---criar-repositorio-no-github) | [HOME](https://github.com/htmribeiro/api-agenda-evento/wiki/) | [UP](https://github.com/htmribeiro/api-agenda-evento/wiki/m18-instalar-e-configurar-git#1803---instalar-e-configurar-git) | [NEXT >]() |**
 
 [](Links)
 
