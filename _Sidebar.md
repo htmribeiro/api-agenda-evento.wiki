@@ -5,13 +5,13 @@
 ### Module 14 - Função
 
 * [**Explicação Função**](https://github.com/htmribeiro/api-agenda-evento/wiki/Explica%C3%A7%C3%A3o-Fun%C3%A7%C3%A3o#1401---explica%C3%A7%C3%A3o-fun%C3%A7%C3%A3o)
-* [**Prepare-se para a Guerra**](https://github.com/htmribeiro/api-agenda-evento/wiki/Prepare-se-para-a-guerra#1402---prepare-se-para-a-guerra)
-* [**Exercícios e Gabaritos**](https://github.com/htmribeiro/api-agenda-evento/wiki/Exercicios-e-Gabaritos#m%C3%B3dulo-14---exerc%C3%ADcios-e-gabaritos)
+* [**Prepare-se para a Guerra**](https://github.com/htmribeiro/api-agenda-evento/wiki/m14-Prepare-se-para-a-guerra#1402---prepare-se-para-a-guerra)
+* [**Exercícios e Gabaritos**](https://github.com/htmribeiro/api-agenda-evento/wiki/m14-Exercicios-e-Gabaritos#m%C3%B3dulo-14---exerc%C3%ADcios-e-gabaritos)
 
 ### Module 15 - Tudo em Python é objeto
 
 * [**Introdução a objeto**](https://github.com/htmribeiro/api-agenda-evento/wiki/Introdu%C3%A7%C3%A3o-a-objeto#1501---introdu%C3%A7%C3%A3o-a-objetos)
-* [**Prepare-se para a Guerra**](https://github.com/htmribeiro/api-agenda-evento/wiki/)
+* [**Prepare-se para a Guerra**](https://github.com/htmribeiro/api-agenda-evento/wiki/m15-Prepare-se-para-a-gerra#1502---prepare-se-para-a-guerra)
 * [**Exercícios e Gabaritos**](https://github.com/htmribeiro/api-agenda-evento/wiki/)
 
 ### Module 18 - Setup Campeão

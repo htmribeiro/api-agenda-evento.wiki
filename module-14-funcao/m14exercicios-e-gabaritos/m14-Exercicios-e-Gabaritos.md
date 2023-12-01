@@ -345,7 +345,7 @@ print(f'O preço com 10% de desconto é: {desconto}')
 
 ---
 
-**| [< PREV](https://github.com/htmribeiro/api-agenda-evento/wiki/Prepare-se-para-a-guerra#1402---prepare-se-para-a-guerra) | [HOME](https://github.com/htmribeiro/api-agenda-evento/wiki/) | [UP](https://github.com/htmribeiro/api-agenda-evento/wiki/Exercicios-e-Gabaritos#m%C3%B3dulo-14---exerc%C3%ADcios-e-gabaritos) | [NEXT >](https://github.com/htmribeiro/api-agenda-evento/wiki/Introdu%C3%A7%C3%A3o-a-objeto#1501---introdu%C3%A7%C3%A3o-a-objetos) |**
+**| [< PREV](https://github.com/htmribeiro/api-agenda-evento/wiki/m14-Prepare-se-para-a-guerra#1402---prepare-se-para-a-guerra) | [HOME](https://github.com/htmribeiro/api-agenda-evento/wiki/) | [UP](https://github.com/htmribeiro/api-agenda-evento/wiki/m14-Exercicios-e-Gabaritos#m%C3%B3dulo-14---exerc%C3%ADcios-e-gabaritos) | [NEXT >](https://github.com/htmribeiro/api-agenda-evento/wiki/Introdu%C3%A7%C3%A3o-a-objeto#1501---introdu%C3%A7%C3%A3o-a-objetos) |**
 
 [](links)
 
