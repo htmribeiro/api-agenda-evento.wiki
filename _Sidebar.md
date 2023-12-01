@@ -21,4 +21,7 @@
 * [**Instalar e configurar GIT**](https://github.com/htmribeiro/api-agenda-evento/wiki/m18-instalar-e-configurar-git#1803---instalar-e-configurar-git)
 
 ---
-**| [HOME](https://github.com/htmribeiro/api-agenda-evento/wiki/home) | [TOP](https://github.com/htmribeiro/api-agenda-evento/wiki/_sidebar#course-content) |**
+<center>
+
+**| [HOME](https://github.com/htmribeiro/api-agenda-evento/wiki/home) |**
+</center>
