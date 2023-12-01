@@ -1,4 +1,4 @@
-# Módulo 15 - Exercícios e Gabaritos
+# Módulo 15 | Exercícios e Gabaritos
 
 ## [Exercício 1][e1]
 
@@ -254,7 +254,7 @@
 
 ---
 
-**| [< PREV](https://github.com/htmribeiro/api-agenda-evento/wiki/m15-Prepare-se-para-a-gerra#1502---prepare-se-para-a-guerra) | [UP](https://github.com/htmribeiro/api-agenda-evento/wiki/m15-Exercicios-e-Gabaritos#m%C3%B3dulo-15---exerc%C3%ADcios-e-gabaritos) | [NEXT >]() |**
+**| [< PREV](https://github.com/htmribeiro/api-agenda-evento/wiki/m15-Prepare-se-para-a-gerra#1502---prepare-se-para-a-guerra) | [UP](https://github.com/htmribeiro/api-agenda-evento/wiki/m15-Exerc%C3%ADcios-e-Gabaritos#m%C3%B3dulo-15--exerc%C3%ADcios-e-gabaritos) | [NEXT >]() |**
 
 [](links)
 
