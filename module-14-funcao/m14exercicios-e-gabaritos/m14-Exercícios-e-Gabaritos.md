@@ -1,4 +1,4 @@
-# Módulo 14 - Exercícios e Gabaritos
+# Módulo 14 | Exercícios e Gabaritos
 
 ## [Exercício 1][e1]
 
